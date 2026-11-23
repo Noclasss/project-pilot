@@ -19,7 +19,7 @@ The implementation is being prepared separately. These descriptions are project 
 
 ## Status
 
-The release candidate was reported locally committed and its **229 offline tests passed**. Those tests are not proof of a clean installation, safe upgrade, production recovery, security clearance, or permission to redistribute the implementation.
+The separate local candidate was reported to pass **235 offline tests**; its later smoke harness remains local and is not published in this repository. Those tests are not proof of a clean installation, safe upgrade, production recovery, security clearance, or permission to redistribute the implementation.
 
 | Gate | Status |
 | --- | --- |
